@@ -1,4 +1,4 @@
-# SMART HOSPITAL MANAGEMENT SYSTEM (SmartHMS)
+# SMART HOSPITAL MANAGEMENT SYSTEM 
 
 ## 🏥 Enterprise-Grade AI-Powered Healthcare Platform
 
